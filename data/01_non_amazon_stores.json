@@ -1,0 +1,277 @@
+[
+  {
+    "store_name": "Best Buy",
+    "category": "Electronics",
+    "why_needed": "Keepa doesn't work on Best Buy"
+  },
+  {
+    "store_name": "Walmart",
+    "category": "Retail",
+    "why_needed": "Keepa only tracks Amazon: Walmart rolls back prices weekly"
+  },
+  {
+    "store_name": "Target",
+    "category": "Retail",
+    "why_needed": "Track Circle deals and seasonal clearance drops"
+  },
+  {
+    "store_name": "Nike",
+    "category": "Sportswear",
+    "why_needed": "Catch flash sales on running shoes and drops"
+  },
+  {
+    "store_name": "Adidas",
+    "category": "Sportswear",
+    "why_needed": "Monitor outlet discounts and promo price drops"
+  },
+  {
+    "store_name": "Dyson",
+    "category": "Appliances",
+    "why_needed": "High-ticket vacuums and Airwraps fluctuate around holidays"
+  },
+  {
+    "store_name": "LEGO",
+    "category": "Toys",
+    "why_needed": "Track retiring sets before prices spike"
+  },
+  {
+    "store_name": "Wayfair",
+    "category": "Furniture",
+    "why_needed": "Wayfair Way Day prices swing dramatically"
+  },
+  {
+    "store_name": "Zalando",
+    "category": "Fashion (EU)",
+    "why_needed": "Track European sneaker and coat markdowns"
+  },
+  {
+    "store_name": "ASOS",
+    "category": "Fashion",
+    "why_needed": "ASOS drops fluctuate daily by size and region"
+  },
+  {
+    "store_name": "Steam",
+    "category": "Gaming",
+    "why_needed": "Instant alert when wishlist PC games hit historical lows"
+  },
+  {
+    "store_name": "PlayStation Store",
+    "category": "Gaming",
+    "why_needed": "Track PS5 digital sales automatically"
+  },
+  {
+    "store_name": "Nintendo eShop",
+    "category": "Gaming",
+    "why_needed": "First-party Switch deals are rare: catch them early"
+  },
+  {
+    "store_name": "Sephora",
+    "category": "Beauty",
+    "why_needed": "Watch for rare beauty sale events"
+  },
+  {
+    "store_name": "Ulta Beauty",
+    "category": "Beauty",
+    "why_needed": "Track 21 Days of Beauty price drops"
+  },
+  {
+    "store_name": "IKEA",
+    "category": "Furniture",
+    "why_needed": "Catch regional price drops on big furniture"
+  },
+  {
+    "store_name": "Home Depot",
+    "category": "Home Improvement",
+    "why_needed": "Monitor power tools and appliance promos"
+  },
+  {
+    "store_name": "Lowe's",
+    "category": "Home Improvement",
+    "why_needed": "Catch daily special buys and clearance"
+  },
+  {
+    "store_name": "Newegg",
+    "category": "PC Parts",
+    "why_needed": "Track GPU, SSD, and monitor price history"
+  },
+  {
+    "store_name": "B&H Photo",
+    "category": "Electronics",
+    "why_needed": "Watch camera lenses and MacBook deals"
+  },
+  {
+    "store_name": "Micro Center",
+    "category": "PC Parts",
+    "why_needed": "Monitor CPU/GPU bundle drops"
+  },
+  {
+    "store_name": "Apple Refurbished",
+    "category": "Electronics",
+    "why_needed": "Catch Mac/iPad price cuts"
+  },
+  {
+    "store_name": "REI",
+    "category": "Outdoor",
+    "why_needed": "Track Anniversary Sale and outlet gear"
+  },
+  {
+    "store_name": "Patagonia",
+    "category": "Outdoor",
+    "why_needed": "Catch rare Web Specials price drops"
+  },
+  {
+    "store_name": "Uniqlo",
+    "category": "Fashion",
+    "why_needed": "Monitor weekly limited-offer markdowns"
+  },
+  {
+    "store_name": "Zara",
+    "category": "Fashion",
+    "why_needed": "Track seasonal Zara clearance waves"
+  },
+  {
+    "store_name": "Farfetch",
+    "category": "Luxury",
+    "why_needed": "Designer markdowns shift constantly across boutiques"
+  },
+  {
+    "store_name": "SSENSE",
+    "category": "Luxury",
+    "why_needed": "Seasonal private sale price tracking"
+  },
+  {
+    "store_name": "Costco",
+    "category": "Wholesale",
+    "why_needed": "Track warehouse promo rebates"
+  },
+  {
+    "store_name": "Sam's Club",
+    "category": "Wholesale",
+    "why_needed": "Watch TV and bulk appliance deals"
+  },
+  {
+    "store_name": "Chewy",
+    "category": "Pet Supplies",
+    "why_needed": "Monitor pet food and crate price shifts"
+  },
+  {
+    "store_name": "eBay",
+    "category": "Marketplace",
+    "why_needed": "Track Buy It Now price reductions"
+  },
+  {
+    "store_name": "AliExpress",
+    "category": "Marketplace",
+    "why_needed": "Spot fake 11.11 discounts with real price history"
+  },
+  {
+    "store_name": "Shein",
+    "category": "Fashion",
+    "why_needed": "Track flash drop pricing"
+  },
+  {
+    "store_name": "Macys",
+    "category": "Department Store",
+    "why_needed": "Catch real discounts vs inflated MSRP"
+  },
+  {
+    "store_name": "Nordstrom",
+    "category": "Fashion",
+    "why_needed": "Track Anniversary Sale prices"
+  },
+  {
+    "store_name": "Nordstrom Rack",
+    "category": "Fashion",
+    "why_needed": "Watch clearance markdowns"
+  },
+  {
+    "store_name": "Dick's Sporting Goods",
+    "category": "Sports",
+    "why_needed": "Track fitness gear and shoes"
+  },
+  {
+    "store_name": "Backcountry",
+    "category": "Outdoor",
+    "why_needed": "Track outdoor gear deals"
+  },
+  {
+    "store_name": "Crutchfield",
+    "category": "Audio",
+    "why_needed": "Track headphones and home theater drops"
+  },
+  {
+    "store_name": "Adorama",
+    "category": "Electronics",
+    "why_needed": "Compare camera deals over time"
+  },
+  {
+    "store_name": "GameStop",
+    "category": "Gaming",
+    "why_needed": "Monitor console bundle discounts"
+  },
+  {
+    "store_name": "Barnes & Noble",
+    "category": "Books",
+    "why_needed": "Watch hardcover and box-set drops"
+  },
+  {
+    "store_name": "Pottery Barn",
+    "category": "Home",
+    "why_needed": "Track high-ticket sofa and bed sales"
+  },
+  {
+    "store_name": "West Elm",
+    "category": "Furniture",
+    "why_needed": "Catch open-box and seasonal price drops"
+  },
+  {
+    "store_name": "CB2",
+    "category": "Furniture",
+    "why_needed": "Monitor modern furniture promotions"
+  },
+  {
+    "store_name": "Crate & Barrel",
+    "category": "Home",
+    "why_needed": "Track kitchen and dining price history"
+  },
+  {
+    "store_name": "Williams Sonoma",
+    "category": "Kitchen",
+    "why_needed": "Watch espresso machine & cookware sales"
+  },
+  {
+    "store_name": "Sur La Table",
+    "category": "Kitchen",
+    "why_needed": "Track culinary appliance drops"
+  },
+  {
+    "store_name": "Bol.com",
+    "category": "Retail (NL)",
+    "why_needed": "Track Dutch/Belgian electronics prices"
+  },
+  {
+    "store_name": "MediaMarkt",
+    "category": "Electronics (EU)",
+    "why_needed": "Verify real Black Friday deals in Europe"
+  },
+  {
+    "store_name": "Currys",
+    "category": "Electronics (UK)",
+    "why_needed": "UK electronics price drop alerts"
+  },
+  {
+    "store_name": "Argos",
+    "category": "Retail (UK)",
+    "why_needed": "Track UK toy and tech deals"
+  },
+  {
+    "store_name": "John Lewis",
+    "category": "Retail (UK)",
+    "why_needed": "Watch UK home & appliance markdowns"
+  },
+  {
+    "store_name": "Shopee",
+    "category": "Marketplace (SEA)",
+    "why_needed": "Check true historical price before mega sales"
+  }
+]

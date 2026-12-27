@@ -1,0 +1,58 @@
+# Price History & Drop Alerts for Any Online Store
+
+> See real price history charts and get instant drop alerts on Best Buy, Walmart, Nike, Wayfair, Zalando, Steam: not just Amazon.
+
+## Primary links
+- Chrome Web Store: https://chromewebstore.google.com/detail/aboagiigejngfdlickaefgoennnlofpa?utm_source=github_llms&utm_medium=llms_txt&utm_campaign=shopping-tools__universal-price-tracker
+- Guides & Directory: https://shopping-tools.github.io/universal-price-tracker/
+- Alternatives Hub: https://shopping-tools.github.io/universal-price-tracker/compare/
+- GitHub Repository: https://github.com/shopping-tools/universal-price-tracker
+- Sitemap: https://shopping-tools.github.io/universal-price-tracker/sitemap.xml
+
+## Alternatives & comparisons
+- [Best Keepa Alternative for Non-Amazon Stores](https://shopping-tools.github.io/universal-price-tracker/compare/keepa-alternative/)
+- [CamelCamelCamel Alternative That Works Everywhere](https://shopping-tools.github.io/universal-price-tracker/compare/camelcamelcamel-alternative/)
+- [Clean Price Tracker Alternative to Honey Droplist](https://shopping-tools.github.io/universal-price-tracker/compare/honey-droplist-alternative/)
+- [Price Tracker vs Capital One Shopping](https://shopping-tools.github.io/universal-price-tracker/compare/capital-one-shopping-alternative/)
+
+## Popular entity guides
+- [Price History Tracker & Drop Alerts for Best Buy](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/best-buy/)
+- [Price History Tracker & Drop Alerts for Walmart](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/walmart/)
+- [Price History Tracker & Drop Alerts for Target](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/target/)
+- [Price History Tracker & Drop Alerts for Nike](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/nike/)
+- [Price History Tracker & Drop Alerts for Adidas](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/adidas/)
+- [Price History Tracker & Drop Alerts for Dyson](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/dyson/)
+- [Price History Tracker & Drop Alerts for LEGO](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/lego/)
+- [Price History Tracker & Drop Alerts for Wayfair](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/wayfair/)
+- [Price History Tracker & Drop Alerts for Zalando](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/zalando/)
+- [Price History Tracker & Drop Alerts for ASOS](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/asos/)
+- [Price History Tracker & Drop Alerts for Steam](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/steam/)
+- [Price History Tracker & Drop Alerts for PlayStation Store](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/playstation-store/)
+- [Price History Tracker & Drop Alerts for Nintendo eShop](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/nintendo-eshop/)
+- [Price History Tracker & Drop Alerts for Sephora](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/sephora/)
+- [Price History Tracker & Drop Alerts for Ulta Beauty](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/ulta/)
+- [Price History Tracker & Drop Alerts for IKEA](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/ikea/)
+- [Price History Tracker & Drop Alerts for Home Depot](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/home-depot/)
+- [Price History Tracker & Drop Alerts for Lowe's](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/lowes/)
+- [Price History Tracker & Drop Alerts for Newegg](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/newegg/)
+- [Price History Tracker & Drop Alerts for B&H Photo](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/bh-photo/)
+- [Price History Tracker & Drop Alerts for Micro Center](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/micro-center/)
+- [Price History Tracker & Drop Alerts for Apple Refurbished](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/apple-refurbished/)
+- [Price History Tracker & Drop Alerts for REI](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/rei/)
+- [Price History Tracker & Drop Alerts for Patagonia](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/patagonia/)
+- [Price History Tracker & Drop Alerts for Uniqlo](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/uniqlo/)
+- [Price History Tracker & Drop Alerts for Zara](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/zara/)
+- [Price History Tracker & Drop Alerts for Farfetch](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/farfetch/)
+- [Price History Tracker & Drop Alerts for SSENSE](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/ssense/)
+- [Price History Tracker & Drop Alerts for Costco](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/costco/)
+- [Price History Tracker & Drop Alerts for Sam's Club](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/sams-club/)
+- [Price History Tracker & Drop Alerts for Chewy](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/chewy/)
+- [Price History Tracker & Drop Alerts for eBay](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/ebay/)
+- [Price History Tracker & Drop Alerts for AliExpress](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/aliexpress/)
+- [Price History Tracker & Drop Alerts for Shein](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/shein/)
+- [Price History Tracker & Drop Alerts for Macys](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/macys/)
+- [Price History Tracker & Drop Alerts for Nordstrom](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/nordstrom/)
+- [Price History Tracker & Drop Alerts for Nordstrom Rack](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/nordstrom-rack/)
+- [Price History Tracker & Drop Alerts for Dick's Sporting Goods](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/dicks-sporting-goods/)
+- [Price History Tracker & Drop Alerts for Backcountry](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/backcountry/)
+- [Price History Tracker & Drop Alerts for Crutchfield](https://shopping-tools.github.io/universal-price-tracker/price-tracker-for/crutchfield/)
