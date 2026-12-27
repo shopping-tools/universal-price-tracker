@@ -1,4 +1,4 @@
-# Price History & Drop Alerts for Any Online Store
+# Price history and drop alerts for online stores
 
 > See real price history charts and get instant drop alerts on Best Buy, Walmart, Nike, Wayfair, Zalando, Steam: not just Amazon.
 
